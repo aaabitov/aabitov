@@ -1,0 +1,9 @@
+node_modules
+.next
+dist
+coverage
+data
+drizzle
+.env
+.DS_Store
+.vercel
